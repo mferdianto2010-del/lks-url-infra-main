@@ -17,7 +17,7 @@ locals {
       valueFrom = var.ssm_db_url_arn
     },
     {
-      name      = "SQS_QUEUE_URL"
+      name      = "SQS_URL"
       valueFrom = var.ssm_sqs_url_arn
     },
     {
@@ -39,7 +39,7 @@ locals {
       valueFrom = var.ssm_db_url_arn
     },
     {
-      name      = "SQS_QUEUE_URL"
+      name      = "SQS_URL"
       valueFrom = var.ssm_sqs_url_arn
     },
     {
