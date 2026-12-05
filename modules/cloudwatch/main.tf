@@ -1,8 +1,6 @@
-# TODO: ADD MISSING VALUES TO RESOURCES BELOW
-
 resource "aws_cloudwatch_log_group" "api" {
-  name              = ""
-  retention_in_days =
+  name              = "/ecs/lks-url-shortener-api"
+  retention_in_days = 7
 
   tags = {
     Name    = "/ecs/lks-url-shortener-api"
@@ -11,8 +9,8 @@ resource "aws_cloudwatch_log_group" "api" {
 }
 
 resource "aws_cloudwatch_log_group" "analytics" {
-  name              = ""
-  retention_in_days =
+  name              = "/ecs/lks-url-analytics"
+  retention_in_days = 7
 
   tags = {
     Name    = "/ecs/lks-url-analytics"
@@ -21,8 +19,8 @@ resource "aws_cloudwatch_log_group" "analytics" {
 }
 
 resource "aws_cloudwatch_log_group" "frontend" {
-  name              = ""
-  retention_in_days =
+  name              = "/ecs/lks-url-frontend"
+  retention_in_days = 7
 
   tags = {
     Name    = "/ecs/lks-url-frontend"

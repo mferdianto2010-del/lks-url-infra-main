@@ -8,7 +8,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "" #TODO: SET THIS VALUE TO PROPER BUCKET NAME
+    bucket = "lks-url-tfstate-malang-wildanf"
     key    = "terraform.tfstate"
     region = "us-east-1"
   }
