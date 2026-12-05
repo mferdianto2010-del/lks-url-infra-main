@@ -18,7 +18,7 @@ resource "aws_db_instance" "main" {
   storage_type           = "gp3"
   db_name                = "urlshortener"
   username               = var.db_username
-  password               = "LKS-Shortener26!"
+  password               = var.db_password
   db_subnet_group_name   = aws_db_subnet_group.main.name
   vpc_security_group_ids = [var.rds_sg_id]
   publicly_accessible    = false
