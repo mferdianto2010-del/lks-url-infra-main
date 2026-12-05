@@ -8,7 +8,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "lks-url-tfstate-malang-wildanf"
+    bucket = "lks-url-tfstate-malamg-wildanf"
     key    = "terraform.tfstate"
     region = "us-east-1"
   }
